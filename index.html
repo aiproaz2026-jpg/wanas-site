@@ -3,108 +3,193 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>تحميل ونس | تطبيق التواصل الاجتماعي الجديد</title>
+<title>تحميل ونس — تطبيق التواصل الاجتماعي الجديد</title>
 <meta name="description" content="نزّل ونس على أندرويد مجاناً. منشورات وستوريز وفيديوهات ومجالس صوتية، وتوثيق بلون تختاره. تحميل مباشر من غير متجر.">
-<meta name="theme-color" content="#0B0B10">
 <meta property="og:title" content="نزّل ونس دلوقتي">
 <meta property="og:description" content="تطبيق ونس على أندرويد، مجاني بالكامل، تحميل مباشر في دقيقة.">
-<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0B10">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B10;--surface:#15151C;--border:#2A2A34;--text:#F5F1E8;--muted:#9A9AA5;--g1:#F2C14E;--g2:#B8860B;--grad:linear-gradient(135deg,var(--g1),var(--g2))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(650px 420px at 88% 6%,#F2C14E26,transparent),radial-gradient(500px 400px at 5% 45%,#B8860B22,transparent),var(--bg)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.6rem}
+.logo i{width:42px;height:42px;border-radius:13px;background:var(--grad);color:#0B0B10;display:grid;place-items:center;font-style:normal;font-weight:900;box-shadow:0 8px 24px #F2C14E44}
+.btn{max-width:100%;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 32px;border-radius:999px;font-weight:800;font-size:1.15rem;background:var(--grad);color:#0B0B10;box-shadow:0 12px 34px #F2C14E44;transition:transform .2s;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn.sm{min-height:44px;padding:0 20px;font-size:1rem}
+.btn.ghost{background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:none}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding:30px 0 60px}
+.kicker{color:var(--g1);font-weight:700;margin-bottom:8px}
+h1{font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.2;font-weight:900}
+h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:1.2rem;color:var(--muted);margin:16px 0 26px;max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.meta{margin-top:14px;color:var(--muted);font-size:.95rem}
+.meta b{color:var(--text);font-weight:600}
+.phone{width:min(270px,68vw);aspect-ratio:9/19;margin:auto;border-radius:38px;border:8px solid var(--border);background:var(--surface);box-shadow:0 30px 80px #F2C14E22;animation:float 6s ease-in-out infinite;padding:16px 12px;overflow:hidden}
+.phone .bar{height:9px;width:38%;background:var(--border);border-radius:9px;margin:0 auto 14px}
+.post{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:10px;margin-bottom:10px;font-size:.78rem}
+.post b{display:flex;align-items:center;gap:6px}
+.av{width:24px;height:24px;border-radius:50%;background:var(--grad)}
+.img{height:84px;border-radius:10px;margin-top:8px;background:linear-gradient(135deg,#F2C14E55,#2A2A34)}
+.ok{color:var(--g1)}
+@keyframes float{50%{transform:translateY(-14px)}}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:20px}
+.trust div{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px 18px;color:var(--muted);font-size:.95rem}
+.trust b{display:block;color:var(--text);font-size:1.05rem}
+section{padding:56px 0}
+.kk{text-align:center;color:var(--g1);font-weight:700}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;text-align:center;margin-bottom:8px}
+.h2s{text-align:center;color:var(--muted);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:24px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--g1)}
+.card .ic{font-size:2rem;margin-bottom:6px}
+.card h3{font-size:1.2rem;margin-bottom:4px}
+.card p{color:var(--muted)}
+.steps{list-style:none;counter-reset:s;max-width:720px;margin:auto;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:16px 18px}
+.steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#0B0B10;font-weight:900}
+.note{max-width:720px;margin:18px auto 0;background:#F2C14E12;border:1px solid #F2C14E55;border-radius:20px;padding:18px 20px}
+.note h4{color:var(--g1);margin-bottom:4px}
+.note small{display:block;margin-top:8px;color:var(--muted)}
+.req{max-width:560px;margin:auto;list-style:none;display:grid;gap:10px}
+.req li{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px 16px}
+.req li::before{content:"✓ ";color:var(--g1);font-weight:900}
+details{max-width:720px;margin:0 auto 10px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:14px 18px}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+details p{color:var(--muted);margin-top:8px}
+.final{text-align:center;padding:56px 20px;border-radius:32px;background:var(--surface);border:1px solid var(--g2);margin:30px 0 40px}
+.final h2{margin-bottom:18px}
+footer{text-align:center;color:var(--muted);padding:20px 0 110px;font-size:.9rem}
+footer nav{justify-content:center;gap:18px;flex-wrap:wrap}
+.sticky{position:fixed;inset-inline:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#0B0B10ee;border-top:1px solid var(--border);display:none;transition:transform .3s;z-index:9}
+.sticky .btn{width:100%}
+.sticky.hide{transform:translateY(110%)}
+.js .reveal{opacity:0;transform:translateY(28px);transition:all .7s}
+.js .reveal.on{opacity:1;transform:none}
+[hidden]{display:none!important}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.sub{margin-inline:auto}.cta{justify-content:center}.sticky{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<header class="nav"><div class="wrap">
-  <a class="logo" href="#top">ونس</a>
-  <nav><a href="#features">المميزات</a><a href="#install">التثبيت</a><a href="#faq">الأسئلة الشائعة</a><a href="#download" data-dl-nav>التحميل</a></nav>
-</div></header>
+<div class="bg"></div>
+<div class="wrap">
+<nav><a class="logo" href="#"><i>و</i>ونس</a><a class="btn sm" data-apk href="#">نزّل الآن</a></nav>
 
-<main id="top">
-<div class="hero" id="download"><div class="wrap">
-  <div class="kicker">تطبيق التواصل اللي بيجمع أصحابك في مكان واحد</div>
-  <h1>ونس… خليك قريب من اللي بتحبهم</h1>
+<header class="hero">
+ <div>
+  <p class="kicker">تطبيق التواصل اللي بيجمع أصحابك في مكان واحد</p>
+  <h1>ونس… خليك قريب من <em>اللي بتحبهم</em></h1>
   <p class="sub">منشورات وستوريز وفيديوهات ومجالس صوتية، وأصوات على مزاجك. نزّل ونس على موبايلك الأندرويد في دقيقة واحدة.</p>
-  <div class="cta">
-    <a class="btn primary" id="dl" href="#install" data-dl>نزّل ونس دلوقتي</a>
-    <a class="btn ghost" href="#features">شوف المميزات</a>
-  </div>
-  <div class="hint" id="hint" aria-live="polite"></div>
-  <p class="meta" id="meta">مجاني بالكامل</p>
-  <p class="note">التحميل مباشر من هنا. مش محتاج متجر تطبيقات.</p>
-  <p class="note"><button class="btn ghost" id="copy" type="button" style="min-height:48px;font-size:15px;margin-top:10px">انسخ الرابط</button></p>
-</div></div>
+  <div class="cta"><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a><a class="btn ghost" href="#features">شوف المميزات</a></div>
+  <p class="meta"><span data-fill="ver" hidden>نسخة <b dir="ltr" data-v></b> • </span><span data-fill="min" hidden>أندرويد <b dir="ltr" data-v></b>+ • </span>مجاني بالكامل</p>
+  <p class="meta">التحميل مباشر من هنا. مش محتاج متجر تطبيقات.</p>
+ </div>
+ <div class="phone" aria-hidden="true">
+  <div class="bar"></div>
+  <div class="post"><b><span class="av"></span>أحمد <span class="ok">✔</span></b>أول يوم في ونس 🔥<div class="img"></div><div style="margin-top:6px">❤️ 👍 😂</div></div>
+  <div class="post"><b><span class="av"></span>سارة</b>مجلس صوتي مفتوح دلوقتي 🎙️</div>
+  <div class="post"><b><span class="av"></span>مريم</b>ستوري جديدة ✨<div class="img" style="height:56px"></div></div>
+ </div>
+</header>
 
-<div class="trust"><div class="wrap"><ul>
-  <li><b>مجاني بالكامل</b>مفيش اشتراكات ولا رسوم.</li>
-  <li><b>تحميل مباشر</b>من غير متجر، من غير خطوات زيادة.</li>
-  <li><b>تسجيل بحساب جوجل</b>دخول في ثانية.</li>
-  <li><b>تحديثات مستمرة</b>كل نسخة جديدة بتتحط هنا.</li>
-</ul></div></div>
+<div class="trust reveal">
+ <div><b>مجاني بالكامل</b>مفيش اشتراكات ولا رسوم.</div>
+ <div><b>تحميل مباشر</b>من غير متجر، من غير خطوات زيادة.</div>
+ <div><b>تسجيل بحساب جوجل</b>دخول في ثانية.</div>
+ <div><b>تحديثات مستمرة</b>كل نسخة جديدة بتتحط هنا.</div>
+</div>
 
-<section id="features"><div class="wrap">
-  <div class="head"><div class="kicker">إيه اللي هتلاقيه في ونس</div><h2>حاجات كتير في تطبيق واحد</h2><p>من أول المنشور لحد المجلس الصوتي، كل حاجة على بعد ضغطة.</p></div>
-  <div class="grid">
-    <div class="card"><div class="n">١</div><h3>المنشورات والتفاعلات</h3><p>انشر نص أو صورة أو فيديو، وردّ على أصحابك بريأكشنز وتعليقات. وتقدر تعدّل تعليقك أو تمسحه في أي وقت.</p></div>
-    <div class="card"><div class="n">٢</div><h3>الستوريز</h3><p>ستوريز صور وفيديو من أصحابك في الخلاصة، وستوريز صوتية تحكي بيها اللي في دماغك.</p></div>
-    <div class="card"><div class="n">٣</div><h3>تبويب الفيديو</h3><p>فيديوهات عامة للكل في تبويب لوحده، وتتحكم في جودة وسرعة التشغيل على حسب النت عندك.</p></div>
-    <div class="card"><div class="n">٤</div><h3>المجالس الصوتية</h3><p>اعمل مجلس صوتي واقعد اتكلم مع أصحابك في غرفة واحدة. زي قعدة على القهوة، بس أونلاين.</p></div>
-    <div class="card"><div class="n">٥</div><h3>أصوات ونس</h3><p>أصوات مخصوصة للتفاعل والتحديث والمشاركة، كلها من روح ونس.</p></div>
-    <div class="card"><div class="n">٦</div><h3>شارة التوثيق</h3><p>وثّق حسابك بشارة، واختار اللون اللي يعجبك.</p></div>
-    <div class="card"><div class="n">٧</div><h3>تنبيهات الصلاة</h3><p>تنبيه الصلاة بصوت ونس، في ميعاده.</p></div>
-    <!-- HOLD until confirmed in final APK: translation, app lock, "wanas khafeef" (see content deck section 3 and 11) -->
-  </div>
-</div></section>
+<section id="features">
+ <p class="kk">إيه اللي هتلاقيه في ونس</p>
+ <h2>حاجات كتير في تطبيق واحد</h2>
+ <p class="h2s">من أول المنشور لحد المجلس الصوتي، كل حاجة على بعد ضغطة.</p>
+ <div class="grid">
+  <div class="card reveal"><div class="ic">📰</div><h3>المنشورات والتفاعلات</h3><p>انشر نص أو صورة أو فيديو، وردّ على أصحابك بريأكشنز وتعليقات. وتقدر تعدّل تعليقك أو تمسحه في أي وقت.</p></div>
+  <div class="card reveal"><div class="ic">✨</div><h3>الستوريز</h3><p>ستوريز صور وفيديو من أصحابك في الخلاصة، وستوريز صوتية تحكي بيها اللي في دماغك.</p></div>
+  <div class="card reveal"><div class="ic">🎬</div><h3>تبويب الفيديو</h3><p>فيديوهات عامة للكل في تبويب لوحده، وتتحكم في جودة وسرعة التشغيل على حسب النت عندك.</p></div>
+  <div class="card reveal"><div class="ic">🎙️</div><h3>المجالس الصوتية</h3><p>اعمل مجلس صوتي واقعد اتكلم مع أصحابك في غرفة واحدة. زي قعدة على القهوة، بس أونلاين.</p></div>
+  <div class="card reveal"><div class="ic">🔊</div><h3>أصوات ونس</h3><p>أصوات مخصوصة للتفاعل والتحديث والمشاركة، كلها من روح ونس.</p></div>
+  <div class="card reveal"><div class="ic">✔</div><h3>شارة التوثيق</h3><p>وثّق حسابك بشارة، واختار اللون اللي يعجبك.</p></div>
+  <div class="card reveal"><div class="ic">🕌</div><h3>تنبيهات الصلاة</h3><p>تنبيه الصلاة بصوت ونس، في ميعاده.</p></div>
+ </div>
+</section>
 
-<section id="install"><div class="wrap">
-  <div class="head"><h2>نزّل ونس في 6 خطوات</h2><p>دقيقة واحدة وتكون جوه.</p></div>
-  <ol class="steps">
-    <li>اضغط <b>نزّل ونس دلوقتي</b> فوق. ملف التثبيت (APK) هينزل على موبايلك.</li>
-    <li>افتح الملف من شريط التنزيلات أو من مدير الملفات.</li>
-    <li>لو ظهرلك تحذير إن التثبيت من <b>مصادر غير معروفة</b>، اضغط <b>الإعدادات</b> وفعّل السماح للتطبيق اللي بتفتح منه الملف (كروم مثلاً).</li>
-    <li>ارجع للشاشة اللي فاتت واضغط <b>تثبيت</b>.</li>
-    <li>افتح ونس وسجّل بحساب جوجل.</li>
-    <li>خلصت. اعزم أصحابك.</li>
-  </ol>
-  <div class="info">
-    <h3>إيه حكاية "مصادر غير معروفة"؟</h3>
-    <p>أندرويد بيحذّرك من أي تطبيق مش جاي من جوجل بلاي، وده طبيعي لأننا بننزّل النسخة من هنا مباشرة. الحاجة الوحيدة اللي تهم: نزّل النسخة من الصفحة دي بالظبط، ومتحمّلش ونس من أي مكان تاني.</p>
-    <small>اسم الإعداد بيختلف من موبايل للتاني: ممكن تلاقيه "تثبيت تطبيقات غير معروفة" أو "مصادر غير معروفة" أو "تثبيت من مصادر أخرى".</small>
-  </div>
-</div></section>
+<section id="install">
+ <h2>نزّل ونس في 6 خطوات</h2>
+ <p class="h2s">دقيقة واحدة وتكون جوه.</p>
+ <ol class="steps reveal">
+  <li>اضغط <b>نزّل ونس دلوقتي</b> فوق. ملف التثبيت (APK) هينزل على موبايلك.</li>
+  <li>افتح الملف من شريط التنزيلات أو من مدير الملفات.</li>
+  <li>لو ظهرلك تحذير إن التثبيت من <b>مصادر غير معروفة</b>، اضغط <b>الإعدادات</b> وفعّل السماح للتطبيق اللي بتفتح منه الملف (كروم مثلاً).</li>
+  <li>ارجع للشاشة اللي فاتت واضغط <b>تثبيت</b>.</li>
+  <li>افتح ونس وسجّل بحساب جوجل.</li>
+  <li>خلصت. اعزم أصحابك.</li>
+ </ol>
+ <div class="note reveal">
+  <h4>ℹ️ إيه حكاية "مصادر غير معروفة"؟</h4>
+  أندرويد بيحذّرك من أي تطبيق مش جاي من جوجل بلاي، وده طبيعي لأننا بننزّل النسخة من هنا مباشرة. الحاجة الوحيدة اللي تهم: نزّل النسخة من الصفحة دي بالظبط، ومتحمّلش ونس من أي مكان تاني.
+  <small>اسم الإعداد بيختلف من موبايل للتاني: "تثبيت تطبيقات غير معروفة" أو "مصادر غير معروفة" أو "تثبيت من مصادر أخرى".</small>
+ </div>
+</section>
 
-<section id="req"><div class="wrap">
-  <div class="head"><h2>ونس بيشتغل على إيه؟</h2></div>
-  <ul class="req">
-    <li data-req="android">أندرويد <span data-v="MIN_ANDROID">8</span> أو أحدث</li>
-    <li data-req="size">مساحة فاضية حوالي <span dir="ltr" data-v="SIZE"></span></li>
-    <li>اتصال إنترنت (واي فاي أو بيانات)</li>
-    <li>الآيفون؟ لسه مش مدعوم، وشغالين عليه.</li>
-  </ul>
-</div></section>
+<section id="req">
+ <h2>ونس بيشتغل على إيه؟</h2><p class="h2s"></p>
+ <ul class="req">
+  <li data-fill="min" hidden>أندرويد <span dir="ltr" data-v></span> أو أحدث</li>
+  <li data-fill="size" hidden>مساحة فاضية حوالي <span dir="ltr" data-v></span></li>
+  <li>اتصال إنترنت (واي فاي أو بيانات)</li>
+  <li>الآيفون؟ لسه مش مدعوم، وشغالين عليه.</li>
+ </ul>
+</section>
 
-<section id="faq"><div class="wrap">
-  <div class="head"><h2>الأسئلة الشائعة</h2></div>
-  <details><summary>ونس مجاني؟</summary><p>آه، مجاني بالكامل. مفيش اشتراك ولا رسوم.</p></details>
-  <details><summary>ليه مش موجود على جوجل بلاي؟</summary><p>بننزّله هنا مباشرة في الفترة دي. اللي هنا نفس التطبيق، وبيتحدّث بنفس الطريقة.</p></details>
-  <details><summary>التحميل آمن؟</summary><p>الملف جاي من الموقع الرسمي بتاعنا مباشرة. متحمّلش نسخة ونس من أي مكان تاني.</p></details>
-  <details><summary>بيشتغل على الآيفون؟</summary><p>لأ، أندرويد بس دلوقتي.</p></details>
-  <details><summary>أصغر أندرويد بيشتغل عليه إيه؟</summary><p>أندرويد <span data-v="MIN_ANDROID">8</span>.</p></details>
-  <details><summary>التطبيق بياكل نت كتير؟</summary><p>تقدر تظبط جودة الفيديو وسرعة التشغيل على حسب النت عندك.</p></details>
-  <details><summary>إزاي أوثّق حسابي؟</summary><p>من إعدادات الحساب اطلب شارة التوثيق، واختار لونها.</p></details>
-  <details><summary>نسيت الباسورد؟</summary><p>بتسجّل بحساب جوجل، فالدخول بنفس الحساب. لو الحساب نفسه فيه مشكلة، كلّمنا.</p></details>
-  <details data-support><summary>عندي مشكلة أو اقتراح، أعمل إيه؟</summary><p>ابعتلنا على <span data-v="SUPPORT"></span> وقولنا إيه اللي حصل واسم حسابك، وهنرجعلك.</p></details>
-  <details><summary>هينزل تحديث؟</summary><p>آه. كل نسخة جديدة بنحطها هنا في نفس الصفحة.</p></details>
-  <details><summary>أنزّل ونس على أكتر من موبايل؟</summary><p>آه، بنفس حساب جوجل على أي موبايل أندرويد.</p></details>
-</div></section>
-</main>
+<section id="faq">
+ <h2>الأسئلة الشائعة</h2><p class="h2s"></p>
+ <details><summary>ونس مجاني؟</summary><p>آه، مجاني بالكامل. مفيش اشتراك ولا رسوم.</p></details>
+ <details><summary>التحميل آمن؟</summary><p>الملف جاي من الموقع الرسمي بتاعنا مباشرة. متحمّلش نسخة ونس من أي مكان تاني.</p></details>
+ <details><summary>بيشتغل على الآيفون؟</summary><p>لأ، أندرويد بس دلوقتي.</p></details>
+ <details><summary>التطبيق بياكل نت كتير؟</summary><p>تقدر تظبط جودة الفيديو وسرعة التشغيل على حسب النت عندك.</p></details>
+ <details><summary>إزاي أوثّق حسابي؟</summary><p>من إعدادات الحساب اطلب شارة التوثيق، واختار لونها.</p></details>
+ <details><summary>نسيت الباسورد؟</summary><p>بتسجّل بحساب جوجل، فالدخول بنفس الحساب.</p></details>
+ <details><summary>هينزل تحديث؟</summary><p>آه. كل نسخة جديدة بنحطها هنا في نفس الصفحة.</p></details>
+ <details><summary>أنزّل ونس على أكتر من موبايل؟</summary><p>آه، بنفس حساب جوجل على أي موبايل أندرويد.</p></details>
+ <details data-fill="support" hidden><summary>عندي مشكلة أو اقتراح، أعمل إيه؟</summary><p>ابعتلنا على <b dir="ltr" data-v></b> وقولنا إيه اللي حصل واسم حسابك، وهنرجعلك.</p></details>
+</section>
 
-<footer><div class="wrap">
-  <nav><a href="#features">المميزات</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">سياسة الخصوصية</a></nav>
-  <p>© 2026 ونس. كل الحقوق محفوظة.</p>
-  <p>ونس مش تابع لجوجل. أندرويد علامة تجارية لشركة جوجل.</p>
-</div></footer>
-
-<div class="sticky" id="sticky"><a class="btn primary" href="#install" data-dl>نزّل ونس دلوقتي</a></div>
-<script src="config.js"></script>
-<script src="app.js"></script>
-</body></html>
+<div class="final reveal" id="get"><h2>جاهز تبدأ؟</h2><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a></div>
+<footer><nav><a href="#features">المميزات</a><a href="#install">التحميل</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">سياسة الخصوصية</a></nav><p style="margin-top:12px">© 2026 ونس. كل الحقوق محفوظة.</p><p>ونس مش تابع لجوجل. أندرويد علامة تجارية لشركة جوجل.</p></footer>
+</div>
+<div class="sticky" id="sticky"><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a></div>
+<script>document.documentElement.classList.add('js')</script>
+<script>
+/* ===== SWAP HERE: fill when real values exist (empty = hidden) ===== */
+const WANAS = {
+  APK_URL: "",          // real APK link from the app build
+  VERSION: "",          // e.g. "1.0.7"
+  SIZE: "",             // e.g. "42MB"
+  MIN_ANDROID: "",      // e.g. "8.0"
+  SUPPORT: ""           // support email/handle
+};
+const map={ver:WANAS.VERSION,min:WANAS.MIN_ANDROID,size:WANAS.SIZE,support:WANAS.SUPPORT};
+document.querySelectorAll("[data-fill]").forEach(el=>{const v=map[el.dataset.fill];if(v){el.hidden=false;const t=el.querySelector("[data-v]");if(t)t.textContent=v}});
+const ready=!!WANAS.APK_URL;
+document.querySelectorAll("[data-apk]").forEach(a=>{
+  if(ready){a.href=WANAS.APK_URL;a.setAttribute("download","")}
+  else{a.href="#get";a.textContent=a.closest("nav,.sticky")?"قريباً":"النسخة الجديدة بتتجهز… استنى شوية";a.style.pointerEvents="none";a.style.opacity=".75"}
+});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add("on")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const st=document.getElementById("sticky"),ins=document.getElementById("install");
+new IntersectionObserver(e=>st.classList.toggle("hide",e[0].isIntersecting)).observe(ins);
+</script>
+</body>
+</html>
