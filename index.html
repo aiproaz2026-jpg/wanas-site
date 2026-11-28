@@ -8,6 +8,11 @@
 <meta property="og:title" content="نزّل ونس دلوقتي">
 <meta property="og:description" content="تطبيق ونس على أندرويد، مجاني بالكامل، تحميل مباشر في دقيقة.">
 <meta name="theme-color" content="#0B0B10">
+<link rel="canonical" href="https://aiproaz2026-jpg.github.io/wanas-site/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aiproaz2026-jpg.github.io/wanas-site/"><meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://aiproaz2026-jpg.github.io/wanas-site/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="نزّل ونس دلوقتي"><meta name="twitter:image" content="https://aiproaz2026-jpg.github.io/wanas-site/og.png">
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
@@ -23,7 +28,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0
 .logo i{width:42px;height:42px;border-radius:13px;background:var(--grad);color:#0B0B10;display:grid;place-items:center;font-style:normal;font-weight:900;box-shadow:0 8px 24px #F2C14E44}
 .btn{max-width:100%;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 32px;border-radius:999px;font-weight:800;font-size:1.15rem;background:var(--grad);color:#0B0B10;box-shadow:0 12px 34px #F2C14E44;transition:transform .2s;border:0;cursor:pointer;font-family:inherit}
 .btn:hover{transform:translateY(-3px) scale(1.03)}
-.btn.sm{min-height:44px;padding:0 20px;font-size:1rem}
+.btn.sm{min-height:48px;padding:0 20px;font-size:1rem}
 .btn.ghost{background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:none}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding:30px 0 60px}
 .kicker{color:var(--g1);font-weight:700;margin-bottom:8px}
@@ -55,8 +60,8 @@ h2{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;text-align:center;margin-b
 .card h3{font-size:1.2rem;margin-bottom:4px}
 .card p{color:var(--muted)}
 .steps{list-style:none;counter-reset:s;max-width:720px;margin:auto;display:grid;gap:12px}
-.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:16px 18px}
-.steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#0B0B10;font-weight:900}
+.steps li{overflow-wrap:anywhere;counter-increment:s;display:block;position:relative;padding-inline-start:60px!important;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:16px 18px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:18px;top:16px;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#0B0B10;font-weight:900}
 .note{max-width:720px;margin:18px auto 0;background:#F2C14E12;border:1px solid #F2C14E55;border-radius:20px;padding:18px 20px}
 .note h4{color:var(--g1);margin-bottom:4px}
 .note small{display:block;margin-top:8px;color:var(--muted)}
@@ -83,14 +88,14 @@ footer nav{justify-content:center;gap:18px;flex-wrap:wrap}
 <body>
 <div class="bg"></div>
 <div class="wrap">
-<nav><a class="logo" href="#"><i>و</i>ونس</a><a class="btn sm" data-apk href="#">نزّل الآن</a></nav>
+<nav><a class="logo" href="#" aria-label="ونس"><i>و</i>ونس</a><a class="btn sm" data-apk href="#">نزّل الآن</a></nav>
 
 <header class="hero">
  <div>
   <p class="kicker">تطبيق التواصل اللي بيجمع أصحابك في مكان واحد</p>
   <h1>ونس… خليك قريب من <em>اللي بتحبهم</em></h1>
   <p class="sub">منشورات وستوريز وفيديوهات ومجالس صوتية، وأصوات على مزاجك. نزّل ونس على موبايلك الأندرويد في دقيقة واحدة.</p>
-  <div class="cta"><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a><a class="btn ghost" href="#features">شوف المميزات</a></div>
+  <div class="cta"><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a><button class="btn ghost" id="share" type="button" hidden>شارك الصفحة</button><a class="btn ghost" href="#features">شوف المميزات</a></div>
   <p class="meta"><span data-fill="ver" hidden>نسخة <b dir="ltr" data-v></b> • </span><span data-fill="min" hidden>أندرويد <b dir="ltr" data-v></b>+ • </span>مجاني بالكامل</p>
   <p class="meta">التحميل مباشر من هنا. مش محتاج متجر تطبيقات.</p>
  </div>
@@ -142,7 +147,7 @@ footer nav{justify-content:center;gap:18px;flex-wrap:wrap}
  </div>
 </section>
 
-<section id="req">
+<section id="req" hidden>
  <h2>ونس بيشتغل على إيه؟</h2><p class="h2s"></p>
  <ul class="req">
   <li data-fill="min" hidden>أندرويد <span dir="ltr" data-v></span> أو أحدث</li>
@@ -166,7 +171,7 @@ footer nav{justify-content:center;gap:18px;flex-wrap:wrap}
 </section>
 
 <div class="final reveal" id="get"><h2>جاهز تبدأ؟</h2><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a></div>
-<footer><nav><a href="#features">المميزات</a><a href="#install">التحميل</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">سياسة الخصوصية</a></nav><p style="margin-top:12px">© 2026 ونس. كل الحقوق محفوظة.</p><p>ونس مش تابع لجوجل. أندرويد علامة تجارية لشركة جوجل.</p></footer>
+<footer><nav><a href="#features">المميزات</a><a href="#install">التحميل</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">سياسة الخصوصية</a></nav><p style="margin-top:12px"><span dir="ltr">©</span> 2026 ونس. كل الحقوق محفوظة.</p><p>ونس مش تابع لجوجل. أندرويد علامة تجارية لشركة جوجل.</p></footer>
 </div>
 <div class="sticky" id="sticky"><a class="btn" data-apk href="#">نزّل ونس دلوقتي</a></div>
 <script>document.documentElement.classList.add('js')</script>
@@ -181,6 +186,7 @@ const WANAS = {
 };
 const map={ver:WANAS.VERSION,min:WANAS.MIN_ANDROID,size:WANAS.SIZE,support:WANAS.SUPPORT};
 document.querySelectorAll("[data-fill]").forEach(el=>{const v=map[el.dataset.fill];if(v){el.hidden=false;const t=el.querySelector("[data-v]");if(t)t.textContent=v}});
+if(WANAS.VERSION||WANAS.SIZE||WANAS.MIN_ANDROID)document.getElementById("req").hidden=false;
 const ready=!!WANAS.APK_URL;
 document.querySelectorAll("[data-apk]").forEach(a=>{
   if(ready){a.href=WANAS.APK_URL;a.setAttribute("download","")}
@@ -190,6 +196,8 @@ const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 const st=document.getElementById("sticky"),ins=document.getElementById("install");
 new IntersectionObserver(e=>st.classList.toggle("hide",e[0].isIntersecting)).observe(ins);
+const sh=document.getElementById("share");
+if(sh&&navigator.share){sh.hidden=false;sh.addEventListener("click",()=>navigator.share({title:"ونس",text:"نزّل ونس دلوقتي",url:location.href.split("#")[0]}).catch(()=>{}))}
 </script>
 </body>
 </html>
